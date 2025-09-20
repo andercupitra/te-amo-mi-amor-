@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flores Amarillas para Ti</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+  body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(180deg, #fff7d6 0%, #ffe26f 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Mensaje central */
+  .message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #704c00;
+    z-index: 10;
+    animation: fadeIn 4s ease forwards;
+  }
+
+  .message h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    margin: 0;
+    animation: glow 3s ease-in-out infinite alternate;
+  }
+
+  .message p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  /* Animación del mensaje */
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translate(-50%, -60%); }
+    100% { opacity: 1; transform: translate(-50%, -50%); }
+  }
+
+  @keyframes glow {
+    from { text-shadow: 0 0 10px #ffdb4d, 0 0 20px #ffdb4d; }
+    to { text-shadow: 0 0 20px #ffb700, 0 0 40px #ffdb4d; }
+  }
+
+  /* Flores */
+  .flower {
+    position: absolute;
+    bottom: -10vh;
+    width: 100px;
+    height: 100px;
+    animation: floatUp 14s linear infinite;
+    transform-origin: center;
+  }
+
+  .petal {
+    position: absolute;
+    width: 30px;
+    height: 50px;
+    background: radial-gradient(circle at 30% 30%, #ffdb4d, #ffb700);
+    border-radius: 50% 50% 50% 50%;
+    box-shadow: 0 0 10px #ffdb4d;
+  }
+
+  .petal:nth-child(1) { top: 0; left: 35px; }
+  .petal:nth-child(2) { top: 15px; left: 60px; transform: rotate(45deg); }
+  .petal:nth-child(3) { top: 35px; left: 60px; transform: rotate(90deg); }
+  .petal:nth-child(4) { top: 55px; left: 35px; transform: rotate(135deg); }
+  .petal:nth-child(5) { top: 35px; left: 10px; transform: rotate(225deg); }
+  .petal:nth-child(6) { top: 15px; left: 10px; transform: rotate(315deg); }
+
+  .center {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle, #a67c00, #704c00);
+    border-radius: 50%;
+    box-shadow: 0 0 15px #a67c00;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="message">
+    <h1>Flores Amarillas para Ti 🌼</h1>
+    <p>Mi amor, eres mi razón de sonreír cada día.<br>
+    Que estas flores te recuerden cuánto te amo 💛</p>
+  </div>
+
+  <!-- Varias flores flotando -->
+  <div class="flower" style="left:10%; animation-delay:0s;">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+  </div>
+  <div class="flower" style="left:25%; animation-delay:3s;">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+  </div>
+  <div class="flower" style="left:50%; animation-delay:6s;">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+  </div>
+  <div class="flower" style="left:70%; animation-delay:1.5s;">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+  </div>
+  <div class="flower" style="left:90%; animation-delay:4s;">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+  </div>
+</div>
+</body>
+</html>
